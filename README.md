@@ -1,6 +1,4 @@
-# Info-driven Guidance for Target Tracking
-
-Code for the letter: Uncertainty-Aware Guidance for Target Tracking subject to Intermittent Measurements using Motion Model Learning
+# Transformer-based Motion Model for Robust Target Tracking under Intermittent and Noisy Measurements
 
 ## Requirements
 - Run `pip3 install -r requirements.txt` to install all the required packages. You also need the following repositories.
@@ -28,7 +26,7 @@ To run only the quadcopter, do `roslaunch mml_guidance track_hardware.launch`.
 To bag data during hardware experiments run `roslaunch mml_guidance bag_hardware.launch prefix_name:="<insert prefix>"`
 
 ## Motion Model Learning (Neural Network)
-The files needed to run the NN are located in [this DropBox](https://www.dropbox.com/sh/dmmskhd9mjbo9ws/AAD5oRf90joVTDinnghFxzG7a?dl=0).
+The files needed to run the NN, the training datasets, and other supplemental material are located in [this DropBox](https://www.dropbox.com/scl/fo/rkd3ngqk641gi56eqh3cf/AB7NZuAilpBrRIhTsksf7HY?rlkey=4ce2644l7rq2ckkr8bk8cnu4v&st=7nr5a28a&dl=0).
 You should move the csv to `mml_guidance/scripts/mml_network/` and the .pth weights to `mml_guidance/scripts/mml_network/models/`.
 The DropBox also has the data used in the results of the letter.
 
